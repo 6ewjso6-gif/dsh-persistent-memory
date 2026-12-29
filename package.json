@@ -1,7 +1,7 @@
 {
   "name": "dsh-persistent-memory",
   "version": "1.0.0",
-  "description": "持续打磨（persistent goal）引导 + ChatGPT 式 saved memories 长期记忆插件",
+  "description": "持续打磨（persistent goal）引导 + ChatGPT 式长期记忆（主动提炼）+ 历史对话回看插件",
   "type": "module",
   "main": "lib/index.js",
   "icon": "./icon.svg",
@@ -25,7 +25,8 @@
     "deepseek-harness",
     "memory",
     "goal",
-    "persistent"
+    "persistent",
+    "history"
   ],
   "engines": {
     "dsh": "^0.3.0-rc.2"
