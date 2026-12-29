@@ -39,7 +39,7 @@ dsh plugin --profile web add /path/to/dsh-persistent-memory
 ## 限制
 
 - 记忆检索与历史回看都是关键词/子串 + 中文二元切片匹配，不是向量检索。
-- 历史回看读取本机会话文件（`$DSH_HOME/sessions`），首次扫描约 10 秒，之后按 `(size, mtime)` 增量复用索引；大文件（>5MB）短时间内不重复扫描。
+- 历史回看读取本机会话文件（`$DSH_HOME/sessions`），首次扫描约 20 秒（本机 109 个会话 / 268MB 实测 18.6 秒），之后查询约 60–90ms，之后按 `(size, mtime)` 增量复用索引；大文件（>5MB）短时间内不重复扫描。
 - 目标多轮推进依赖宿主已启用的 goal 子系统（`@deepseek-ai/dsh-goal`、`dsh-goal-round-driver`、`dsh-tool-goal`、`dsh-command-goal`）。
 
 
