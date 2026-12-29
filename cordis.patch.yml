@@ -1,0 +1,5 @@
+# dsh-persistent-memory bundle 层：把插件条目插入宿主加载器。
+- insert:
+    - id: dsh-persistent-memory
+      name: 'dsh-persistent-memory'
+      config: {}
